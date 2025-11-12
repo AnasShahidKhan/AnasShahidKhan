@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hi there 👋 I'm Anas!
 
-<!--
-**AnasShahidKhan/AnasShahidKhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Computer Science student at **Swansea University** with a passion for cloud computing, serverless architecture, and full-stack development.
 
-Here are some ideas to get you started:
+Right now, I'm building my portfolio and looking for graduate opportunities starting in 2026.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 My Featured Projects
+
+* **[aws-image-processor](https://github.com/AnasShahidKhan/aws-serverless-image-processor)**
+    * A serverless, event-driven application on AWS that automatically creates thumbnails for S3 image uploads.
+    * **Tech:** AWS Lambda, S3, IAM, CloudWatch, GitHub Actions (CI/CD).
+
+* **[My Portfolio Website](https://github.com/AnasShahidKhan/Portfolio)**
+    * My personal portfolio and blog.
+    * **Tech:** HTML, CSS. JavaScript
+
+---
+
+### 🛠️ Core Technologies
+* **Languages:** Python, Java, JavaScript
+* **Cloud:** AWS (Lambda, S3, IAM)
+* **Web:** React, Node.js, HTML, CSS
+* **Databases:** MySQL
+
+---
+
+### 📫 How to reach me:
+* **LinkedIn:** www.linkedin.com/in/anasshahidkhan
