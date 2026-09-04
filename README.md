@@ -1,6 +1,6 @@
 ### Hi there 👋 I'm Anas!
 
-I'm a third-year Computer Science student at **Swansea University** with a passion for cloud computing, serverless architecture, and full-stack development.
+I'm a Computer Science Graduate from **Swansea University**, who achieved First Class Honours with 78.5% with a passion for cloud computing, serverless architecture, and full-stack development.
 
 Right now, I'm building my portfolio and looking for graduate opportunities starting in 2026.
 
